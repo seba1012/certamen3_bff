@@ -1,0 +1,19 @@
+// Modelo de la API Externa (Mockoon): representa fielmente TODOS los campos
+// que entrega el contrato del backend central hospitalario.
+export class AtencionApi {
+  id: string;
+  pacienteRut: string;
+  pacienteNombre: string;
+  pacienteApellido: string;
+  medicoNombre: string;
+  medicoApellido: string;
+  especialidad: string;
+  fechaHora: string;
+  prevision: string;
+  valorConsulta: number;
+  estado: string;
+  boxAtencion: string;
+  observacionesInternas: string;
+  sucursal: string;
+  codigoArancelario: string;
+}
